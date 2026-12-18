@@ -1,0 +1,21 @@
+name: azkar
+description: تطبيق أذكار - صدقة جارية على روحي وأبي وأمي
+publish_to: 'none'
+version: 1.0.0+1
+environment:
+  sdk: '>=3.5.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  http: ^1.2.2
+  google_mobile_ads: ^5.2.0
+  geolocator: ^13.0.2
+  flutter_compass: ^0.7.0
+  url_launcher: ^6.3.0
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+flutter:
+  uses-material-design: true
